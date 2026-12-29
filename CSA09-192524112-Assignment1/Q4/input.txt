@@ -1,0 +1,5 @@
+Test data (set inside ClinicModel.java)
+Patients: P0001 Ravi 67, P0002 Anu 25
+Doctor: D01 Meena, General, fee 300.00
+Appointment: token 101, 2027-01-05 09:15
+Invalid: blank ID, age 200, paying a bill twice

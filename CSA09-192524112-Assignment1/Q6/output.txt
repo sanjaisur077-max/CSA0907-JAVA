@@ -1,0 +1,12 @@
+Creating walk-in:
+  1. Patient constructor
+  2. WalkInPatient constructor
+Creating appointment:
+  1. Patient constructor
+  2. AppointmentPatient constructor
+Creating emergency:
+  1. Patient constructor
+  2. EmergencyPatient constructor
+P0001 WalkInPatient priority=0
+P0002 AppointmentPatient priority=2
+P0003 EmergencyPatient priority=3

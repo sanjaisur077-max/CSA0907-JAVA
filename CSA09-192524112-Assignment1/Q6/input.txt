@@ -1,0 +1,2 @@
+Test data (set inside Hierarchy.java)
+WalkIn P0001 age 30; Appointment P0002 age 65; Emergency P0003 age 40

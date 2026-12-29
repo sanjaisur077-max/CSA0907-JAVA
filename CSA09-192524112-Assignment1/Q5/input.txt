@@ -1,0 +1,2 @@
+Test data (set inside StaticDemo.java)
+Branches: N (North), S (South); registrations in order N, S, N, N

@@ -1,0 +1,7 @@
+P0001 -> slot 0
+P0001 again -> -1
+P0002 -> slot 1
+P0003 (full) -> -1
+No slots at all -> -1
+Service order (tokens): 4 5 3 2 1
+Empty queue -> -1

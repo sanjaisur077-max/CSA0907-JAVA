@@ -1,0 +1,7 @@
+Token 101: Ravi with Dr. Meena at 2027-01-05T09:15
+Phone of Anu: NOT PROVIDED
+Bill: Rs. 240.00, paid=false
+After payment, paid=true
+Rejected: ID is blank
+Rejected: Invalid age 200
+Rejected: Bill already paid

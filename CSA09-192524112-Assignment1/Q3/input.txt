@@ -1,0 +1,8 @@
+Test data (set inside QueueDemo.java)
+Slots: 2 empty slots; patients P0001, P0001 again, P0002, P0003
+Queue (token, category, age):
+1 WALKIN 30
+2 APPOINTMENT 45
+3 WALKIN 72
+4 EMERGENCY 50
+5 EMERGENCY 8

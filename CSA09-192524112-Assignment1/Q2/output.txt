@@ -1,0 +1,16 @@
+Dr. Meena (General) : 09:00=P0001 09:15=FREE 09:30=FREE 09:45=FREE
+Dr. Arun (Cardiology) : 10:00=FREE 10:30=P0002
+Dr. Farah (Paediatrics) : 11:00=FREE 11:20=FREE 11:40=FREE
+Waiting for Dr. Meena (General): [3, 5]
+Waiting for Dr. Arun (Cardiology): [4]
+Waiting for Dr. Farah (Paediatrics): []
+Age accepted: 67
+Rejected: Age out of range: -4
+Rejected: Age is not a whole number: abc
+Appointment: 2027-01-05T09:15
+Rejected: invalid date/time
+double 0.1 + 0.2 = 0.30000000000000004
+BigDecimal 0.1 + 0.2 = 0.3
+int overflow: MAX_VALUE + 1 = -2147483648
+addExact detected: integer overflow
+Payment status: PENDING
